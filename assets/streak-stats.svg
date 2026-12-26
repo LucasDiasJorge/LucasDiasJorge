@@ -14,20 +14,20 @@
   
       <g text-anchor="middle">
         <text x="82.5" y="52" class="label">Total Contributions</text>
-        <text x="82.5" y="104" class="stat">9,441</text>
+        <text x="82.5" y="104" class="stat">9,450</text>
         <text x="82.5" y="132" class="range">all time</text>
       </g>
   
       <g text-anchor="middle">
         <text x="247.5" y="52" class="label">🔥 Current Streak</text>
-        <text x="247.5" y="104" class="stat stat-accent">1400</text>
-        <text x="247.5" y="132" class="range">Feb 25 - Dec 25</text>
+        <text x="247.5" y="104" class="stat stat-accent">1401</text>
+        <text x="247.5" y="132" class="range">Feb 25 - Dec 26</text>
       </g>
   
       <g text-anchor="middle">
         <text x="412.5" y="52" class="label">Longest Streak</text>
-        <text x="412.5" y="104" class="stat">1400</text>
-        <text x="412.5" y="132" class="range">Feb 25 - Dec 25</text>
+        <text x="412.5" y="104" class="stat">1401</text>
+        <text x="412.5" y="132" class="range">Feb 25 - Dec 26</text>
       </g>
-  <text x="247.5" y="172" text-anchor="middle" class="footer">@LucasDiasJorge · updated 2026-12-25</text>
+  <text x="247.5" y="172" text-anchor="middle" class="footer">@LucasDiasJorge · updated 2026-12-26</text>
 </svg>
